@@ -122,7 +122,7 @@
 <figure><table>
 <thead>
 <tr><th>Methods:</th><th>Description</th></tr></thead>
-<tbody><tr><td>login</td><td>a login system</td></tr><tr><td>run</td><td>override the run method from the Thread class , this method tun the game and also move the agents in the graph</td></tr><tr><td>loadGraph</td><td>loads the graph from the server</td></tr><tr><td>init</td><td>init the game - first get the pokemons from the server and put the agent in a strategic location</td></tr><tr><td>moveAgents</td><td>moves the agents on the graph</td></tr><tr><td>nextNode</td><td>find the shortest path from agent to pokemon using the Dijkstra algorithm</td></tr></tbody>
+<tbody><tr><td>main</td><td>a login system</td></tr><tr><td>run</td><td>override the run method from the Thread class , this method tun the game and also move the agents in the graph</td></tr><tr><td>agentfirstset</td><td>sets first place of agents</td></tr><tr><td>init</td><td>init the game</td></tr><tr><td>moveAgents</td><td>moves the agents on the graph</td></tr></tbody>
 </table></figure>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
