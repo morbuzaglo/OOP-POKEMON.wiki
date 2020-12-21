@@ -1,4 +1,4 @@
-`![](https://i.ibb.co/x7TTXrN/pokemon-Header.jpg)
+``![](https://i.ibb.co/x7TTXrN/pokemon-Header.jpg)
 
 <h2>Pokémon Game</h2>
 <p>Project as part of the object-oriented course JAVA language.</p>
